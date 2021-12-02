@@ -13,7 +13,8 @@ Welcome to the aspirational new home all things belt printing. Most content will
   * flow rate
   * print speeds
 * troubleshooting and remediation
-  * adhesion (in general)
+  * belt adhesion
+  * print quality
   * warped bed
   * belt tension
   * sock interference
