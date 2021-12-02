@@ -2,8 +2,25 @@
 
 Welcome to the aspirational new home all things belt printing. Most content will be geared toward the CR-30 3DPrintMill in the beginning. The first order of business is to establish a corpus of content to be organized. Broad areas to be covered:
 
-1. belt overview and differences bottom-up printing
-2. calibration and tuning
-3. troubleshooting and remediation
-4. mods and upgrades
-
+* belt overview and differences bottom-up printing
+  * overhangs
+  * belt offset
+  * layer height
+* calibration and tuning
+  * E-Steps
+  * Z-Steps
+  * PID
+  * flow rate
+  * print speeds
+* troubleshooting and remediation
+  * adhesion (in general)
+  * warped bed
+  * belt tension
+  * sock interference
+  * nozzle / belt distance
+  * extruder and bowden issues
+* mods and upgrades
+  * linear rails (X or X+Y)
+  * hot ends
+  * nozzles
+  * steppers
