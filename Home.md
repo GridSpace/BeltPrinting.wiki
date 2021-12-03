@@ -3,9 +3,10 @@
 Welcome to the aspirational new home all things belt printing. Most content will be geared toward the CR-30 3DPrintMill in the beginning. The first order of business is to establish a corpus of content to be organized. Broad areas to be covered:
 
 * belt overview and differences bottom-up printing
-  * overhangs
-  * belt offset
+  * supports
   * layer height
+  * nozzle offset
+  * "first layer" issues
 * calibration and tuning
   * E-Steps
   * Z-Steps
