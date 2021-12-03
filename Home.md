@@ -25,3 +25,6 @@ Welcome to the aspirational new home all things belt printing. Most content will
   * hot ends
   * nozzles
   * steppers
+* firmware choices
+  * marlin (stock) [wiki](https://github.com/CR30-Users/Marlin-CR30/wiki)
+  * klipper
