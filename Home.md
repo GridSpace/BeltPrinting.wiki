@@ -10,9 +10,10 @@ Welcome to the aspirational new home all things belt printing. Most content will
 * calibration and tuning
   * E-Steps
   * Z-Steps
-  * PID
+  * PID tuning
   * flow rate
   * print speeds
+  * pressure advance
 * troubleshooting and remediation
   * belt adhesion
   * print quality
