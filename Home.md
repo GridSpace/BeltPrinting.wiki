@@ -16,9 +16,9 @@ Welcome to the aspirational new home all things belt printing. Most content will
   * pressure advance
 * troubleshooting and remediation
   * [[belt adhesion]]
+  * belt tension
   * print quality
   * warped bed
-  * belt tension
   * sock interference
   * nozzle / belt distance
   * extruder and bowden issues
