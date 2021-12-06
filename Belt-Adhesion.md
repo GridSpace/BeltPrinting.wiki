@@ -12,7 +12,7 @@ _Filament curls or simply fails to adhere at all to the belt_
 
 _The print head is pushing the part or the part is coming loose_
 
-1) extrusion factor is too high
+1) extrusion factor is too high (pushing part)
 2) heated bed is warped leading to part rocking
 3) belt is not tight enough making #1 and #2 worse
 4) print is oozing because retraction is insufficient or bowden couplers are failing
