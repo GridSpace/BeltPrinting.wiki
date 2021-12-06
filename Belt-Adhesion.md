@@ -6,6 +6,7 @@ _Filament curls or simply fails to adhere at all to the belt_
 2) heated bed is warped - dismantle and test with straight edge
 3) filament isn't compatible with belt - this is a thing
 4) extrusion factor is off and needs calibration
+5) silicone sock is interfering and hitting the belt
 
 ## Part Separation
 
