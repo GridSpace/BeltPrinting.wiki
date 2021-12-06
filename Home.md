@@ -15,7 +15,7 @@ Welcome to the aspirational new home all things belt printing. Most content will
   * print speeds
   * pressure advance
 * troubleshooting and remediation
-  * belt adhesion
+  * [[belt adhesion]]
   * print quality
   * warped bed
   * belt tension
