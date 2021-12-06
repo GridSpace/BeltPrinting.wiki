@@ -1,3 +1,10 @@
+**Nothing sticks**
+
+1) nozzle is too close or far from belt - run calibration loop
+2) heated bed is warped - dismantle and test with straight edge
+3) filament isn't compatible with belt - this is a thing
+4) extrusion factor is off and needs calibration
+
 **Print head pushing part or knocking it over**
 
 1) extrusion factor is too high
