@@ -1,11 +1,15 @@
-**Nothing sticks**
+## Nothing Sticks
+
+_Filament curls or simply fails to adhere at all to the belt_
 
 1) nozzle is too close or far from belt - run calibration loop
 2) heated bed is warped - dismantle and test with straight edge
 3) filament isn't compatible with belt - this is a thing
 4) extrusion factor is off and needs calibration
 
-**Print head pushing part or knocking it over**
+## Part Separation
+
+_The print head is pushing the part or the part is coming loose_
 
 1) extrusion factor is too high
 2) heated bed is warped leading to part rocking
