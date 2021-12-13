@@ -10,7 +10,7 @@ The basic steps for tuning are:
 4. modify z-steps to fit
 5. re-run these steps until the print length is 100%
 
-In most slicers, you can start with a basic cube and re-scale it to make a suitable test slab. The size typically used for belt printing is 100mm long (Z) by 20mm wide (X) and 5mm tall (Y). There are also pre-made STLs of test slabs available.
+In most slicers, you can start with a basic cube and re-scale it to make a suitable test slab. The size typically used for belt printing is 100mm long (Z) by 20mm wide (X) and 5mm tall (Y). There are also [pre-made STLs](https://github.com/GridSpace/BeltPrinting/blob/main/models/100mm-calibration.stl) of test slabs available.
 
 ## Example
 
