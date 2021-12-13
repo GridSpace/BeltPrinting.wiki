@@ -8,8 +8,8 @@ Welcome to the aspirational new home all things belt printing. Most content will
   * nozzle offset
   * "first layer" issues
 * calibration and tuning
-  * E-Steps
-  * Z-Steps
+  * [[E-Steps]]
+  * [[Z-Steps]]
   * PID tuning
   * flow rate
   * print speeds
