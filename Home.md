@@ -22,7 +22,7 @@ Welcome to the aspirational new home all things belt printing. Most content will
   * sock interference
   * nozzle / belt distance
   * extruder and bowden issues
-* mods and upgrades
+* [mods and upgrades](https://forum.grid.space/t/upgrading-a-cr-30-belt-printer/310/19)
   * linear rails (X or X+Y)
   * hot ends
   * nozzles
