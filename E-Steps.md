@@ -16,6 +16,6 @@ Look at [[Z-Steps]] for how to make the adjustment calculation
 
 [Here is a video](https://youtu.be/iiqVbjOao_g) demonstrating this method
 
-Backing out the filament can be done from the control panel on the front of the printer or through a gcode sender like OctoPrint or Pronterface. The printer must be pre-heated or extruder moves will disabled. The command to send will be something like
+Backing out the filament can be done from the control panel on the front of the printer or through a gcode sender like OctoPrint or Pronterface. The printer must be pre-heated or extruder moves will disabled. The command to send will be something like:
 
 `G0 E-100 F300`
